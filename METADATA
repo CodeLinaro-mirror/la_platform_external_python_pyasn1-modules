@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.python.org/pypi/pyasn1-modules"
   }
-  url {
-    type: GIT
-    value: "https://github.com/etingof/pyasn1-modules"
+  identifier {
+    type: "Git"
+    value: "https://github.com/etingof/pyasn1-modules.git"
+    version: "87e78d03b7b7f9f35afdf7fe85fe55410e5be4ab"
+    closest_version: "v0.2.8"
   }
-  version: "v0.2.8"
   license_type: NOTICE
   last_upgrade_date {
     year: 2020
